@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "gsc_pkhex/1.0.0": {
+        "dependencies": {
+          "PKHeX.Core": "26.10.18.0"
+        },
+        "runtime": {
+          "gsc_pkhex.dll": {}
+        }
+      },
+      "PKHeX.Core/26.10.18.0": {
+        "runtime": {
+          "PKHeX.Core.dll": {
+            "assemblyVersion": "26.10.18.0",
+            "fileVersion": "26.10.18.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "gsc_pkhex/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PKHeX.Core/26.10.18.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

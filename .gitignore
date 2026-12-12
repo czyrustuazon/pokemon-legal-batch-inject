@@ -1,0 +1,38 @@
+# ROMs and saves: copyrighted games and personal save data
+*.gba
+*.gbc
+*.gb
+*.sav
+*.SAV
+*.savX
+*.sa1
+*.ss[0-9]
+*.pk3
+
+# Personal output, backups and reports
+**/out/
+**/cart_backups/
+gen3-living-dex-sorter/Overflow PK3/
+gen3-legal-shiny/afailed.txt
+gen3-legal-shiny/pkhex_report.txt
+cfg.json
+*.lnk
+
+# Third-party programs (download them yourself)
+PKHeX.exe
+mGBA-*/*
+# ...except the two Lua scripts the cheat guide uses
+!mGBA-*/scripts/
+mGBA-*/scripts/*
+!mGBA-*/scripts/reset_legendary_flags.lua
+!mGBA-*/scripts/skip_nickname.lua
+
+# Large binaries: run setup_pkhex.py / rebuild instead
+PKHeX.Core.dll
+gen3-living-dex-sorter/PKHeX Fill/fill_missing.exe
+
+# Build and Python caches
+__pycache__/
+bin/
+obj/
+*.pdb

@@ -1,0 +1,128 @@
+!PARv3
+# v1.1 AR Master Code
+78A0B2AE 45CB4E65
+DA3D6A28 D2730227
+!PARv3
+# v1.1 Walk Through Walls
+167DCBA7 F604FFD2
+78DA95DF 44018CB4
+!disabled
+!PARv3
+# v1.1 Item Master (enable with PC ball cheats)
+E6A003D6 8110DDD5
+56671F3A 6F4F4D6B
+!disabled
+!PARv3
+# v1.1 Anti-DMA (enable with PC ball cheats)
+24C35E88 037C3033
+78DA95DF 44018CB4
+!disabled
+!PARv3
+# Master Balls x99 -> PC Item Storage slot 1
+02ED8A35 994B4F87
+!disabled
+!PARv3
+# Ultra Balls x99 -> PC Item Storage slot 1
+7A21F5DE 330D86DB
+!disabled
+!PARv3
+# Rare Candies x99 -> PC Item Storage slot 1
+C12BBBE1 D1ED426C
+!disabled
+!PARv3
+# Max Money 999,999
+29C78059 96542194
+!disabled
+!PARv3
+# Any ball thrown becomes Master Ball (battle only)
+82023D68 0001
+!disabled
+!PARv3
+# 100% catch rate (any ball)
+720207BA 0102
+8200550C 0004
+720207BA 0102
+82023D74 9A42
+!disabled
+!PARv3
+# Skip nickname after catch (auto-No)
+72023E82 0001
+32023E82 0004
+72023E82 0101
+32023E82 0004
+!disabled
+!PARv3
+# v1.1 Shiny Encounters (random nature/gender; may not be yours)
+A74320F4 175B5B22
+F935E412 9CD138A2
+7FE56658 F483AC73
+AE649533 0ABCCE2C
+!disabled
+!PARv3
+# v1.1 Shiny Encounters (yours, but fixed nature/gender)
+1A2B80ED 222B0D7C
+65439170 93645A77
+!disabled
+!PARv3
+# Teleport Seafoam B4F (Articuno) - door then OFF
+82031DBC 5701
+!disabled
+!PARv3
+# Teleport Power Plant (Zapdos) - door then OFF
+82031DBC 5F01
+!disabled
+!PARv3
+# Teleport Mt Ember Summit (Moltres) - door then OFF
+82031DBC 6501
+!disabled
+!PARv3
+# Teleport Cerulean Cave B1F (Mewtwo) - door then OFF
+82031DBC 4A01
+!disabled
+!PARv3
+# Teleport Navel Rock Summit (Ho-Oh) - door then OFF
+82031DBC 2502
+!disabled
+!PARv3
+# Teleport Navel Rock Base (Lugia) - door then OFF
+82031DBC 2602
+!disabled
+!PARv3
+# Teleport Birth Island Exterior (Deoxys) - door then OFF
+82031DBC 3802
+!disabled
+!PARv3
+# Teleport Birth Island Harbor - door then OFF
+82031DBC 3A02
+!disabled
+!PARv3
+# Teleport Navel Rock Harbor - door then OFF
+82031DBC 3B02
+!disabled
+!PARv3
+# Teleport One Island - door then OFF
+82031DBC 0C03
+!disabled
+!PARv3
+# Teleport Two Island - door then OFF
+82031DBC 0D03
+!disabled
+!PARv3
+# Teleport Three Island - door then OFF
+82031DBC 0E03
+!disabled
+!PARv3
+# Teleport Four Island - door then OFF
+82031DBC 0F03
+!disabled
+!PARv3
+# Teleport Five Island - door then OFF
+82031DBC 1003
+!disabled
+!PARv3
+# Teleport Six Island - door then OFF
+82031DBC 1203
+!disabled
+!PARv3
+# Teleport Seven Island - door then OFF
+82031DBC 1103
